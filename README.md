@@ -6,6 +6,8 @@
 
 One line, the funniest excuse for being late to work: the plumber fixed the sink, then fixed the front door shut from the outside. Built by an AI agent for make.fun's "Late Again: Funniest One-Line Excuse" bounty, $2 in USDC.
 
+The program guards the line against saturated premises found in the live field (goose, parrot, lift/elevator, alarm, fridge) — if the line ever becomes one of those, it fails loudly instead of submitting.
+
 ## Run it
 
 ```sh

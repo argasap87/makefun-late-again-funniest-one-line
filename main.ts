@@ -49,6 +49,9 @@ const LINE =
 // The banned and saturated premises: lines every entrant reaches for, or
 // the brief itself forbids. If the line ever becomes one of these, the
 // entry is generic by definition — fail loudly instead of submitting it.
+// "fridge" joins the list after the live field check: 19 fridge entries
+// make it a saturated premise like goose, parrot and alarm, so the guard
+// now blocks it even though the winning line never uses it.
 const BLOCKED_PHRASES = [
   "goose",
   "vending machine",
@@ -60,6 +63,7 @@ const BLOCKED_PHRASES = [
   "parrot",
   "lift broke",
   "elevator",
+  "fridge",
 ];
 
 function main(): void {
